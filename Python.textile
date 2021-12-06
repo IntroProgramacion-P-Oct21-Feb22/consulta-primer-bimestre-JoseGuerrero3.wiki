@@ -131,5 +131,7 @@ M. (2021, 29 septiembre). Python: ¿Qué es? ¿Cuales son sus características y
 School, T. (2021, 3 septiembre). ¿Quiénes usan Python? Descubre las empresas que utilizan este lenguaje. Tokio School. https://www.tokioschool.com/noticias/quienes-usan-python-empresas/
 1.2. Características — Materiales del entrenamiento de programación en Python - Nivel básico. (s. f.). Logo. https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion1/caracteristicas.html
 
+grupo: José Xavier Guerrero Morillo, José David Piedra Narváez
+
 
 
